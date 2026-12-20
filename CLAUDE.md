@@ -19,6 +19,8 @@ API 개념 학습용 보고서("API 개념 및 만드는 방법 조사 보고서
   - 실행: `npm run dev` (로컬 http://127.0.0.1:8787), 테스트: `npm test`, 배포: `npm run deploy` (Cloudflare 로그인 필요)
   - 결정사항: 맛 점수로 추천할 때는 **지정한 항목만 비교**. 단, 항목이 적으면 코사인이 크기를 무시하므로(smoky=1과 4가 같은 점수) 이 모드는 거리 기반 유사도(1 - 거리/최대거리)를 쓰고, `like=`는 12개 항목 코사인을 씀
   - 알 수 없는 파라미터(오타)는 무시하지 않고 400으로 응답
+- 2026-12-20 배포 완료: https://whisky-api.whisky-api.workers.dev (예: `/api/recommend?like=laphroaig`)
+- 다음: 6번 경매 시세 API
 
 ## 남은 계획
 ### 1단계 마무리
