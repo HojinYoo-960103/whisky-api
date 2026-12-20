@@ -20,7 +20,12 @@ API 개념 학습용 보고서("API 개념 및 만드는 방법 조사 보고서
   - 결정사항: 맛 점수로 추천할 때는 **지정한 항목만 비교**. 단, 항목이 적으면 코사인이 크기를 무시하므로(smoky=1과 4가 같은 점수) 이 모드는 거리 기반 유사도(1 - 거리/최대거리)를 쓰고, `like=`는 12개 항목 코사인을 씀
   - 알 수 없는 파라미터(오타)는 무시하지 않고 400으로 응답
 - 2026-12-20 배포 완료: https://whisky-api.whisky-api.workers.dev (예: `/api/recommend?like=laphroaig`)
-- 다음: 6번 경매 시세 API
+- 6번 완료: `GET /api/distilleries/:id/price?months=12` (기본 12, 1~240)
+  - 대응표: `python scripts/fetch_whiskyhunter.py` → `data/whiskyhunter_slugs.json` (86/86, AnCnoc→knockdhu, Old Pulteney→pulteney)
+  - Whisky Hunter 자료는 2024-11에서 멈춰 있음 (2026-12 확인). 응답 note에 최신 월 표시
+  - Cache API(`caches.default`)로 하루 캐시, `X-Cache: HIT/MISS` 헤더로 확인 가능 (workers.dev에서도 HIT 확인됨)
+  - summary.mean_per_lot은 월 평균의 평균이 아니라 총액÷병 수
+- 다음: 7번(선택, 관세청 수입 통계) 또는 3단계 웹 화면
 
 ## 남은 계획
 ### 1단계 마무리

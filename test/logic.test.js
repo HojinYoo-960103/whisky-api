@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { listDistilleries, getDistillery, recommend, ApiError } from "../src/logic.js";
+import { listDistilleries, getDistillery, recommend, ApiError, parseMonths, summarizePrice } from "../src/logic.js";
 
 const data = JSON.parse(readFileSync(new URL("../data/distilleries.json", import.meta.url), "utf-8"));
 
@@ -50,4 +50,30 @@ test("잘못된 파라미터는 400", () => {
   throwsStatus(() => recommend(data, { like: "laphroaig", smoky: "4" }), 400);
   throwsStatus(() => recommend(data, { like: "laphroaig", limit: "0" }), 400);
   throwsStatus(() => recommend(data, { like: "nope" }), 404);
+});
+
+test("시세: 최근 N개월만, 최신 월이 먼저, 병당 평균은 총액÷병 수", () => {
+  const rows = [
+    { dt: "2024-09-01", winning_bid_mean: 100, winning_bid_min: 10, winning_bid_max: 500, trading_volume: 1000, lots_count: 10 },
+    { dt: "2024-11-01", winning_bid_mean: 300, winning_bid_min: 20, winning_bid_max: 900, trading_volume: 300, lots_count: 1 },
+    { dt: "2024-10-01", winning_bid_mean: 200, winning_bid_min: 5, winning_bid_max: 700, trading_volume: 2000, lots_count: 10 },
+  ];
+  const { summary, monthly } = summarizePrice(rows, 2);
+  assert.deepEqual(monthly.map((m) => m.month), ["2024-11", "2024-10"]);
+  assert.equal(summary.period, "2024-10 ~ 2024-11");
+  assert.equal(summary.lots, 11);
+  assert.equal(summary.mean_per_lot, 209.09); // 2300 / 11
+  assert.equal(summary.max, 900);
+  assert.deepEqual(summarizePrice([], 12), { summary: null, monthly: [] });
+});
+
+test("시세: months 검증", () => {
+  assert.equal(parseMonths(undefined), 12);
+  assert.equal(parseMonths("24"), 24);
+  for (const bad of ["0", "241", "abc", "1.5"]) throwsStatus(() => parseMonths(bad), 400);
+});
+
+test("시세 대응표: 86개 증류소 모두 slug가 있음", () => {
+  const slugs = JSON.parse(readFileSync(new URL("../data/whiskyhunter_slugs.json", import.meta.url), "utf-8"));
+  assert.ok(data.distilleries.every((d) => slugs[d.id]));
 });

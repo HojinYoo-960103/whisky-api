@@ -56,12 +56,19 @@ npm run dev       # http://127.0.0.1:8787 에서 로컬 실행
 | `GET /api/distilleries/laphroaig` | 증류소 상세 |
 | `GET /api/recommend?like=laphroaig&limit=3` | 비슷한 증류소 (12개 맛 항목 코사인 유사도) |
 | `GET /api/recommend?smoky=4&sweetness=1` | 맛 점수로 추천 (지정한 항목만, 거리 기반 유사도) |
+| `GET /api/distilleries/laphroaig/price?months=12` | 경매 시세 (Whisky Hunter 월별 낙찰 통계, GBP, 하루 캐시) |
+
+배포 주소: https://whisky-api.whisky-api.workers.dev
+
+시세 대응표(`data/whiskyhunter_slugs.json`)는 `python scripts/fetch_whiskyhunter.py`로 다시 만들 수 있습니다.
+Whisky Hunter 자료는 2024년 11월까지만 있습니다.
 
 응답의 `reasons`에는 왜 비슷한지(공통으로 강한 맛, 또는 요청 값과 가까운 맛)가 들어 있습니다.
 
 ## 출처와 이용 조건
 - **맛 분류 데이터**: David Wishart, *Whisky Classified*의 86개 증류소·12개 맛 항목 분류. R 패키지 DescTools(GPL-2 이상)에 포함된 `d.whisky` 데이터셋에서 추출했습니다. 공개·배포할 때는 이 출처를 함께 표기하세요.
 - **위키데이터**: CC0 (자유 이용)
+- **경매 시세**: [Whisky Hunter](https://whiskyhunter.net) 공개 API의 월별 낙찰 통계 (API가 실시간으로 대신 호출하며, 출처를 응답에 표기)
 
 ## 한계
 - 맛 점수는 **병 단위가 아니라 증류소 단위**입니다. 같은 증류소라도 숙성 연수·캐스크에 따라 맛이 다릅니다.

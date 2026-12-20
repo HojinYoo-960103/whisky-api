@@ -31,6 +31,48 @@ export function getDistillery(data, id) {
   return d;
 }
 
+// ---------- 경매 시세 ----------
+
+export function parseMonths(raw) {
+  if (raw === undefined || raw === null) return 12;
+  const n = /^\d+$/.test(raw) ? Number(raw) : NaN;
+  if (!(n >= 1 && n <= 240)) throw new ApiError(400, "months는 1~240 사이의 정수여야 합니다.");
+  return n;
+}
+
+// Whisky Hunter 월별 자료(rows)를 최근 months개월만 골라 정리한다.
+// rows 예: { dt: "2024-11-01", winning_bid_mean: 225.38, winning_bid_min, winning_bid_max, trading_volume, lots_count }
+export function summarizePrice(rows, months) {
+  const monthly = [...rows]
+    .sort((a, b) => b.dt.localeCompare(a.dt)) // 최신 월이 먼저
+    .slice(0, months)
+    .map((r) => ({
+      month: r.dt.slice(0, 7), // "2024-11"
+      lots: r.lots_count,
+      mean: r.winning_bid_mean,
+      min: r.winning_bid_min,
+      max: r.winning_bid_max,
+      volume: r.trading_volume,
+    }));
+
+  if (!monthly.length) return { summary: null, monthly };
+
+  const lots = monthly.reduce((s, m) => s + m.lots, 0);
+  const volume = monthly.reduce((s, m) => s + m.volume, 0);
+  return {
+    summary: {
+      period: `${monthly.at(-1).month} ~ ${monthly[0].month}`,
+      months: monthly.length,
+      lots, // 낙찰된 병(출품) 수 합계
+      volume: Math.round(volume * 100) / 100, // 낙찰 총액
+      // 월 평균들을 다시 평균내면 거래가 적은 달이 과하게 반영되므로, 총액 ÷ 병 수로 계산
+      mean_per_lot: lots ? Math.round((volume / lots) * 100) / 100 : null,
+      max: Math.max(...monthly.map((m) => m.max)),
+    },
+    monthly,
+  };
+}
+
 // ---------- 추천 ----------
 
 // 12차원 코사인 유사도: 두 맛 벡터의 '방향(맛의 균형)'이 얼마나 같은지 (0~1)
