@@ -1,0 +1,2612 @@
+{
+  "meta": {
+    "count": 86,
+    "flavor_scale": "0(없음) ~ 4(매우 강함)",
+    "flavors": {
+      "body": "바디감",
+      "sweetness": "단맛",
+      "smoky": "스모키(피트)",
+      "medicinal": "약품향(짠맛)",
+      "tobacco": "담배(유황)향",
+      "honey": "꿀(바닐라)",
+      "spicy": "스파이시(나무)",
+      "winey": "와인(셰리)",
+      "nutty": "견과(크림)",
+      "malty": "몰트(곡물)",
+      "fruity": "과일향",
+      "floral": "꽃향"
+    },
+    "sources": [
+      "David Wishart, 'Whisky Classified' 맛 분류 데이터 (86개 증류소, 12개 맛 항목) — R 패키지 DescTools의 d.whisky 데이터셋(GPL-2 이상)에서 추출",
+      "위키데이터(CC0) — 설립연도·소유사 (raw/wikidata.json이 있을 때만)"
+    ],
+    "notes": [
+      "맛 점수는 병 단위가 아닌 증류소 단위이며, 오래전에 정리된 자료라 현재 제품과 다를 수 있음",
+      "description_ko는 맛 점수에서 자동 생성한 문장임",
+      "location은 원본의 영국 격자 좌표(OSGB36)를 위경도로 변환한 값"
+    ],
+    "built": "2026-12-20"
+  },
+  "distilleries": [
+    {
+      "id": "aberfeldy",
+      "name": "Aberfeldy",
+      "name_ko": "애버펠디",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PH15 2EB",
+        "lat": 56.62519,
+        "lng": -3.8502
+      },
+      "founded": 1896,
+      "owner": "Bacardi",
+      "wikidata_id": "Q319559"
+    },
+    {
+      "id": "aberlour",
+      "name": "Aberlour",
+      "name_ko": "아벨라워",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 4,
+        "spicy": 3,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 3,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디, 꿀(바닐라)·단맛·스파이시(나무) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 9PJ",
+        "lat": 57.46739,
+        "lng": -3.22964
+      },
+      "founded": 1826,
+      "owner": "Pernod Ricard",
+      "wikidata_id": "Q319639"
+    },
+    {
+      "id": "ancnoc",
+      "name": "AnCnoc",
+      "name_ko": "아녹",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 0,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛·과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB5 5LI",
+        "lat": 57.44175,
+        "lng": -2.78529
+      },
+      "founded": 1894,
+      "owner": "Inver House Distillers",
+      "wikidata_id": "Q982649"
+    },
+    {
+      "id": "ardbeg",
+      "name": "Ardbeg",
+      "name_ko": "아드벡",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 4,
+        "sweetness": 1,
+        "smoky": 4,
+        "medicinal": 4,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 0
+      },
+      "description_ko": "묵직한 바디, 스모키(피트)·약품향(짠맛) 풍미가 두드러짐",
+      "location": {
+        "postcode": "PA42 7EB",
+        "lat": 55.64061,
+        "lng": -6.1085
+      },
+      "founded": 1794,
+      "owner": "LVMH",
+      "wikidata_id": "Q274"
+    },
+    {
+      "id": "ardmore",
+      "name": "Ardmore",
+      "name_ko": "아드모어",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 3,
+        "fruity": 1,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 몰트(곡물) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB54 4NH",
+        "lat": 57.35056,
+        "lng": -2.74363
+      },
+      "founded": 1898,
+      "owner": null,
+      "wikidata_id": "Q639631"
+    },
+    {
+      "id": "arran",
+      "name": "Arran",
+      "name_ko": "아란",
+      "region": "islands",
+      "region_ko": "아일랜즈(섬)",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 0,
+        "malty": 1,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "KA27 8HJ",
+        "lat": 55.69915,
+        "lng": -5.27889
+      },
+      "founded": 1995,
+      "owner": null,
+      "wikidata_id": "Q699163"
+    },
+    {
+      "id": "auchentoshan",
+      "name": "Auchentoshan",
+      "name_ko": "오켄토션",
+      "region": "lowland",
+      "region_ko": "로우랜드",
+      "flavors": {
+        "body": 0,
+        "sweetness": 2,
+        "smoky": 0,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 3
+      },
+      "description_ko": "가벼운 바디, 과일향·꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "G81 4SJ",
+        "lat": 55.92237,
+        "lng": -4.43934
+      },
+      "founded": 1823,
+      "owner": "Suntory Global Spirits",
+      "wikidata_id": "Q758604"
+    },
+    {
+      "id": "auchroisk",
+      "name": "Auchroisk",
+      "name_ko": "오크로이스크",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 3XS",
+        "lat": 57.52387,
+        "lng": -2.99086
+      },
+      "founded": 1974,
+      "owner": null,
+      "wikidata_id": "Q758618"
+    },
+    {
+      "id": "aultmore",
+      "name": "Aultmore",
+      "name_ko": "올트모어",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·견과(크림) 위주",
+      "location": {
+        "postcode": "AB55 3QY",
+        "lat": 57.52387,
+        "lng": -2.99086
+      },
+      "founded": 1896,
+      "owner": "Bacardi",
+      "wikidata_id": "Q4821838"
+    },
+    {
+      "id": "balblair",
+      "name": "Balblair",
+      "name_ko": "발블레어",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV19 1LB",
+        "lat": 57.84273,
+        "lng": -4.17775
+      },
+      "founded": 1790,
+      "owner": null,
+      "wikidata_id": "Q804683"
+    },
+    {
+      "id": "balmenach",
+      "name": "Balmenach",
+      "name_ko": "발메낙",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 4,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 3,
+        "nutty": 3,
+        "malty": 0,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디, 단맛·와인(셰리)·견과(크림) 풍미가 두드러짐",
+      "location": {
+        "postcode": "PH26 3PF",
+        "lat": 57.32571,
+        "lng": -3.53366
+      },
+      "founded": 1824,
+      "owner": null,
+      "wikidata_id": "Q805469"
+    },
+    {
+      "id": "balvenie",
+      "name": "Balvenie",
+      "name_ko": "발베니",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 3,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디, 꿀(바닐라) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 4DH",
+        "lat": 57.45284,
+        "lng": -3.1235
+      },
+      "founded": 1892,
+      "owner": "William Grant & Sons",
+      "wikidata_id": "Q805853"
+    },
+    {
+      "id": "ben-nevis",
+      "name": "Ben Nevis",
+      "name_ko": "벤네비스",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 4,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PH33 6TJ",
+        "lat": 56.83495,
+        "lng": -5.07342
+      },
+      "founded": 1825,
+      "owner": "Nikka Whisky Distilling",
+      "wikidata_id": "Q816571"
+    },
+    {
+      "id": "benriach",
+      "name": "Benriach",
+      "name_ko": "벤리악",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV30 8SJ",
+        "lat": 57.60889,
+        "lng": -3.28279
+      },
+      "founded": 1898,
+      "owner": "Brown-Forman",
+      "wikidata_id": "Q818147"
+    },
+    {
+      "id": "benrinnes",
+      "name": "Benrinnes",
+      "name_ko": "벤리네스",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 3,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 3,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디, 꿀(바닐라)·몰트(곡물) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 9NN",
+        "lat": 57.44351,
+        "lng": -3.23784
+      },
+      "founded": 1835,
+      "owner": "Diageo",
+      "wikidata_id": "Q818145"
+    },
+    {
+      "id": "benromach",
+      "name": "Benromach",
+      "name_ko": "벤로막",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "IV36 3EB",
+        "lat": 57.61374,
+        "lng": -3.61976
+      },
+      "founded": 1898,
+      "owner": "Gordon & MacPhail",
+      "wikidata_id": "Q265437"
+    },
+    {
+      "id": "bladnoch",
+      "name": "Bladnoch",
+      "name_ko": "블라드녹",
+      "region": "lowland",
+      "region_ko": "로우랜드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 3
+      },
+      "description_ko": "가벼운 바디, 꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "DG8 9AB",
+        "lat": 54.85819,
+        "lng": -4.45895
+      },
+      "founded": 1817,
+      "owner": null,
+      "wikidata_id": "Q634538"
+    },
+    {
+      "id": "blair-athol",
+      "name": "Blair Athol",
+      "name_ko": "블레어 아솔",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PH16 5LY",
+        "lat": 56.69806,
+        "lng": -3.71854
+      },
+      "founded": 1798,
+      "owner": "Diageo",
+      "wikidata_id": "Q881152"
+    },
+    {
+      "id": "bowmore",
+      "name": "Bowmore",
+      "name_ko": "보모어",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 3,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 1,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 스모키(피트) 풍미가 두드러짐",
+      "location": {
+        "postcode": "PA43 7GS",
+        "lat": 55.75602,
+        "lng": -6.28381
+      },
+      "founded": 1779,
+      "owner": "Suntory",
+      "wikidata_id": "Q51905"
+    },
+    {
+      "id": "bruichladdich",
+      "name": "Bruichladdich",
+      "name_ko": "브룩라디",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 1,
+        "sweetness": 1,
+        "smoky": 2,
+        "medicinal": 2,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 스모키(피트)·약품향(짠맛) 위주",
+      "location": {
+        "postcode": "PA49 7UN",
+        "lat": 55.76847,
+        "lng": -6.35936
+      },
+      "founded": 1881,
+      "owner": null,
+      "wikidata_id": "Q51908"
+    },
+    {
+      "id": "bunnahabhain",
+      "name": "Bunnahabhain",
+      "name_ko": "부나하벤",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 3
+      },
+      "description_ko": "가벼운 바디, 꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "PA46 7RR",
+        "lat": 55.88247,
+        "lng": -6.12366
+      },
+      "founded": 1881,
+      "owner": null,
+      "wikidata_id": "Q51910"
+    },
+    {
+      "id": "caol-ila",
+      "name": "Caol Ila",
+      "name_ko": "쿨일라",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 3,
+        "sweetness": 1,
+        "smoky": 4,
+        "medicinal": 2,
+        "tobacco": 1,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 1,
+        "floral": 1
+      },
+      "description_ko": "묵직한 바디, 스모키(피트) 풍미가 두드러짐",
+      "location": {
+        "postcode": "PA46 7RL",
+        "lat": 55.8548,
+        "lng": -6.10937
+      },
+      "founded": 1846,
+      "owner": "Diageo",
+      "wikidata_id": "Q51913"
+    },
+    {
+      "id": "cardhu",
+      "name": "Cardhu",
+      "name_ko": "카듀",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 7RY",
+        "lat": 57.47077,
+        "lng": -3.35565
+      },
+      "founded": 1824,
+      "owner": "Diageo",
+      "wikidata_id": "Q893272"
+    },
+    {
+      "id": "clynelish",
+      "name": "Clynelish",
+      "name_ko": "클라이넬리시",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 3,
+        "medicinal": 3,
+        "tobacco": 1,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 0
+      },
+      "description_ko": "묵직한 바디, 스모키(피트)·약품향(짠맛) 풍미가 두드러짐",
+      "location": {
+        "postcode": "KW9 6LB",
+        "lat": 58.01365,
+        "lng": -3.85921
+      },
+      "founded": 1967,
+      "owner": "Diageo",
+      "wikidata_id": "Q124932"
+    },
+    {
+      "id": "cragganmore",
+      "name": "Cragganmore",
+      "name_ko": "크래간모어",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB37 9AB",
+        "lat": 57.41003,
+        "lng": -3.38986
+      },
+      "founded": 1869,
+      "owner": null,
+      "wikidata_id": "Q893266"
+    },
+    {
+      "id": "craigellachie",
+      "name": "Craigellachie",
+      "name_ko": "크라겔라키",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 1,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 4
+      },
+      "description_ko": "중간 바디, 꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 9ST",
+        "lat": 57.48891,
+        "lng": -3.18733
+      },
+      "founded": 1891,
+      "owner": "Bacardi",
+      "wikidata_id": "Q1138727"
+    },
+    {
+      "id": "dailuaine",
+      "name": "Dailuaine",
+      "name_ko": "달루안",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 4,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "묵직한 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "AB38 7RE",
+        "lat": 57.45292,
+        "lng": -3.27615
+      },
+      "founded": 1851,
+      "owner": null,
+      "wikidata_id": "Q258976"
+    },
+    {
+      "id": "dalmore",
+      "name": "Dalmore",
+      "name_ko": "달모어",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 1
+      },
+      "description_ko": "묵직한 바디, 과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV17 0UT",
+        "lat": 57.68856,
+        "lng": -4.23912
+      },
+      "founded": 1839,
+      "owner": null,
+      "wikidata_id": "Q893151"
+    },
+    {
+      "id": "dalwhinnie",
+      "name": "Dalwhinnie",
+      "name_ko": "달위니",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PH19 1AB",
+        "lat": 56.93856,
+        "lng": -4.24229
+      },
+      "founded": 1897,
+      "owner": "Diageo",
+      "wikidata_id": "Q773797"
+    },
+    {
+      "id": "deanston",
+      "name": "Deanston",
+      "name_ko": "딘스톤",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 3,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 몰트(곡물) 풍미가 두드러짐",
+      "location": {
+        "postcode": "FK16 6AG",
+        "lat": 56.18938,
+        "lng": -4.07106
+      },
+      "founded": 1966,
+      "owner": null,
+      "wikidata_id": "Q5246792"
+    },
+    {
+      "id": "dufftown",
+      "name": "Dufftown",
+      "name_ko": "더프타운",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 0,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 4BR",
+        "lat": 57.43807,
+        "lng": -3.12837
+      },
+      "founded": 1895,
+      "owner": "Diageo",
+      "wikidata_id": "Q1263993"
+    },
+    {
+      "id": "edradour",
+      "name": "Edradour",
+      "name_ko": "에드라두어",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 4,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 견과(크림)·단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "PH16 5JP",
+        "lat": 56.70154,
+        "lng": -3.70074
+      },
+      "founded": 1825,
+      "owner": null,
+      "wikidata_id": "Q982705"
+    },
+    {
+      "id": "fettercairn",
+      "name": "Fettercairn",
+      "name_ko": "페터캐런",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 1,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 3,
+        "fruity": 1,
+        "floral": 1
+      },
+      "description_ko": "가벼운 바디, 몰트(곡물) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB30 1YE",
+        "lat": 56.84663,
+        "lng": -2.47933
+      },
+      "founded": 1824,
+      "owner": "Whyte and Mackay / Emperador Inc.",
+      "wikidata_id": "Q967985"
+    },
+    {
+      "id": "glen-elgin",
+      "name": "Glen Elgin",
+      "name_ko": "글렌 엘긴",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 3
+      },
+      "description_ko": "중간 바디, 단맛·꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV30 3SL",
+        "lat": 57.63264,
+        "lng": -3.29719
+      },
+      "founded": 1898,
+      "owner": null,
+      "wikidata_id": "Q138037"
+    },
+    {
+      "id": "glen-garioch",
+      "name": "Glen Garioch",
+      "name_ko": "글렌 기어리",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 1,
+        "smoky": 3,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 3,
+        "winey": 1,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 스모키(피트)·스파이시(나무) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB51 0ES",
+        "lat": 57.33843,
+        "lng": -2.31694
+      },
+      "founded": 1797,
+      "owner": null,
+      "wikidata_id": "Q982670"
+    },
+    {
+      "id": "glen-grant",
+      "name": "Glen Grant",
+      "name_ko": "글렌 그란트",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 0,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 단맛·견과(크림) 위주",
+      "location": {
+        "postcode": "AB38 7BS",
+        "lat": 57.53046,
+        "lng": -3.21056
+      },
+      "founded": 1840,
+      "owner": "Campari Group / Pernod Ricard",
+      "wikidata_id": "Q982683"
+    },
+    {
+      "id": "glen-keith",
+      "name": "Glen Keith",
+      "name_ko": "글렌 키스",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 3BU",
+        "lat": 57.52387,
+        "lng": -2.99086
+      },
+      "founded": 1957,
+      "owner": null,
+      "wikidata_id": "Q1461648"
+    },
+    {
+      "id": "glen-moray",
+      "name": "Glen Moray",
+      "name_ko": "글렌 모레이",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 4
+      },
+      "description_ko": "가벼운 바디, 꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV30 1YE",
+        "lat": 57.64364,
+        "lng": -3.34483
+      },
+      "founded": 1897,
+      "owner": null,
+      "wikidata_id": "Q982841"
+    },
+    {
+      "id": "glen-ord",
+      "name": "Glen Ord",
+      "name_ko": "글렌 오드",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디의 균형 잡힌 스타일, 단맛·스파이시(나무) 위주",
+      "location": {
+        "postcode": "IV6 7UJ",
+        "lat": 57.52356,
+        "lng": -4.47618
+      },
+      "founded": 1838,
+      "owner": null,
+      "wikidata_id": "Q982663"
+    },
+    {
+      "id": "glen-scotia",
+      "name": "Glen Scotia",
+      "name_ko": "글렌 스코시아",
+      "region": "campbeltown",
+      "region_ko": "캠벨타운",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 2,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 1
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PA28 6DS",
+        "lat": 55.42981,
+        "lng": -5.60374
+      },
+      "founded": 1832,
+      "owner": null,
+      "wikidata_id": "Q741360"
+    },
+    {
+      "id": "glen-spey",
+      "name": "Glen Spey",
+      "name_ko": "글렌 스페이",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 0,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 7AU",
+        "lat": 57.52663,
+        "lng": -3.20792
+      },
+      "founded": 1878,
+      "owner": null,
+      "wikidata_id": "Q637058"
+    },
+    {
+      "id": "glenallachie",
+      "name": "Glenallachie",
+      "name_ko": "글렌알라키",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 9LR",
+        "lat": 57.45548,
+        "lng": -3.22674
+      },
+      "founded": 1967,
+      "owner": null,
+      "wikidata_id": "Q185904"
+    },
+    {
+      "id": "glendronach",
+      "name": "Glendronach",
+      "name_ko": "글렌드로낙",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 4,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 4,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 0
+      },
+      "description_ko": "묵직한 바디, 와인(셰리) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB54 6DA",
+        "lat": 57.49292,
+        "lng": -2.64893
+      },
+      "founded": 1826,
+      "owner": null,
+      "wikidata_id": "Q240163"
+    },
+    {
+      "id": "glendullan",
+      "name": "Glendullan",
+      "name_ko": "글렌듈란",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디, 과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 4DJ",
+        "lat": 57.44804,
+        "lng": -3.11802
+      },
+      "founded": 1897,
+      "owner": null,
+      "wikidata_id": "Q283103"
+    },
+    {
+      "id": "glenfarclas",
+      "name": "Glenfarclas",
+      "name_ko": "글렌파클라스",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 4,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 3,
+        "nutty": 2,
+        "malty": 3,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛·와인(셰리)·몰트(곡물) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB37 9BD",
+        "lat": 57.42688,
+        "lng": -3.31805
+      },
+      "founded": 1836,
+      "owner": null,
+      "wikidata_id": "Q652203"
+    },
+    {
+      "id": "glenfiddich",
+      "name": "Glenfiddich",
+      "name_ko": "글렌피딕",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 0,
+        "winey": 0,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 4DH",
+        "lat": 57.45284,
+        "lng": -3.1235
+      },
+      "founded": 1886,
+      "owner": "William Grant & Sons",
+      "wikidata_id": "Q911587"
+    },
+    {
+      "id": "glengoyne",
+      "name": "Glengoyne",
+      "name_ko": "글렌고인",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 0,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "G63 9LB",
+        "lat": 56.015,
+        "lng": -4.36271
+      },
+      "founded": 1833,
+      "owner": "Ian Macleod Distillers Limited",
+      "wikidata_id": "Q982852"
+    },
+    {
+      "id": "glenkinchie",
+      "name": "Glenkinchie",
+      "name_ko": "글렌킨치",
+      "region": "lowland",
+      "region_ko": "로우랜드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 단맛·스파이시(나무) 위주",
+      "location": {
+        "postcode": "EH34 5ET",
+        "lat": 55.89012,
+        "lng": -2.89085
+      },
+      "founded": 1825,
+      "owner": null,
+      "wikidata_id": "Q982834"
+    },
+    {
+      "id": "glenlivet",
+      "name": "Glenlivet",
+      "name_ko": "글렌리벳",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 3
+      },
+      "description_ko": "중간 바디, 단맛·꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB37 9DB",
+        "lat": 57.34241,
+        "lng": -3.33812
+      },
+      "founded": 1824,
+      "owner": null,
+      "wikidata_id": "Q301412"
+    },
+    {
+      "id": "glenlossie",
+      "name": "Glenlossie",
+      "name_ko": "글렌로시",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 단맛·스파이시(나무) 위주",
+      "location": {
+        "postcode": "IV30 3SS",
+        "lat": 57.63264,
+        "lng": -3.29719
+      },
+      "founded": 1876,
+      "owner": "Diageo",
+      "wikidata_id": "Q1531018"
+    },
+    {
+      "id": "glenmorangie",
+      "name": "Glenmorangie",
+      "name_ko": "글렌모렌지",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스파이시(나무) 위주",
+      "location": {
+        "postcode": "IV19 1PZ",
+        "lat": 57.82358,
+        "lng": -4.07673
+      },
+      "founded": 1843,
+      "owner": "LVMH",
+      "wikidata_id": "Q157974"
+    },
+    {
+      "id": "glenrothes",
+      "name": "Glenrothes",
+      "name_ko": "글렌로시스",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 0
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 7AA",
+        "lat": 57.52688,
+        "lng": -3.20977
+      },
+      "founded": 1878,
+      "owner": null,
+      "wikidata_id": "Q982492"
+    },
+    {
+      "id": "glenturret",
+      "name": "Glenturret",
+      "name_ko": "글렌터렛",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "PH7 4HA",
+        "lat": 56.3906,
+        "lng": -3.85419
+      },
+      "founded": null,
+      "owner": "Lalique Group",
+      "wikidata_id": "Q982994"
+    },
+    {
+      "id": "highland-park",
+      "name": "Highland Park",
+      "name_ko": "하이랜드 파크",
+      "region": "islands",
+      "region_ko": "아일랜즈(섬)",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 3,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 스모키(피트) 풍미가 두드러짐",
+      "location": {
+        "postcode": "KW15 1SU",
+        "lat": 58.96701,
+        "lng": -2.95222
+      },
+      "founded": 1788,
+      "owner": null,
+      "wikidata_id": "Q982844"
+    },
+    {
+      "id": "inchgower",
+      "name": "Inchgower",
+      "name_ko": "인치고워",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB56 5AB",
+        "lat": 57.66194,
+        "lng": -2.96352
+      },
+      "founded": 1871,
+      "owner": null,
+      "wikidata_id": "Q982658"
+    },
+    {
+      "id": "isle-of-jura",
+      "name": "Isle of Jura",
+      "name_ko": "아일 오브 주라",
+      "region": "islands",
+      "region_ko": "아일랜즈(섬)",
+      "flavors": {
+        "body": 2,
+        "sweetness": 1,
+        "smoky": 2,
+        "medicinal": 2,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 1,
+        "floral": 1
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 스모키(피트)·약품향(짠맛) 위주",
+      "location": {
+        "postcode": "PA60 7XT",
+        "lat": 55.83301,
+        "lng": -5.95143
+      },
+      "founded": 1810,
+      "owner": null,
+      "wikidata_id": "Q49646"
+    },
+    {
+      "id": "knockando",
+      "name": "Knockando",
+      "name_ko": "녹칸두",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 7RT",
+        "lat": 57.45725,
+        "lng": -3.34381
+      },
+      "founded": 1898,
+      "owner": "Diageo",
+      "wikidata_id": "Q982812"
+    },
+    {
+      "id": "lagavulin",
+      "name": "Lagavulin",
+      "name_ko": "라가불린",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 4,
+        "sweetness": 1,
+        "smoky": 4,
+        "medicinal": 4,
+        "tobacco": 1,
+        "honey": 0,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 1,
+        "malty": 1,
+        "fruity": 1,
+        "floral": 0
+      },
+      "description_ko": "묵직한 바디, 스모키(피트)·약품향(짠맛) 풍미가 두드러짐",
+      "location": {
+        "postcode": "PA42 7DZ",
+        "lat": 55.63561,
+        "lng": -6.12595
+      },
+      "founded": 1816,
+      "owner": "Diageo",
+      "wikidata_id": "Q280"
+    },
+    {
+      "id": "laphroaig",
+      "name": "Laphroaig",
+      "name_ko": "라프로익",
+      "region": "islay",
+      "region_ko": "아일라",
+      "flavors": {
+        "body": 4,
+        "sweetness": 2,
+        "smoky": 4,
+        "medicinal": 4,
+        "tobacco": 1,
+        "honey": 0,
+        "spicy": 0,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 1,
+        "fruity": 0,
+        "floral": 0
+      },
+      "description_ko": "묵직한 바디, 스모키(피트)·약품향(짠맛) 풍미가 두드러짐",
+      "location": {
+        "postcode": "PA42 7DU",
+        "lat": 55.62957,
+        "lng": -6.15313
+      },
+      "founded": 1815,
+      "owner": "Suntory Global Spirits",
+      "wikidata_id": "Q51888"
+    },
+    {
+      "id": "linkwood",
+      "name": "Linkwood",
+      "name_ko": "링크우드",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 0,
+        "malty": 1,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛·과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV30 3RD",
+        "lat": 57.63264,
+        "lng": -3.29719
+      },
+      "founded": 1821,
+      "owner": "Diageo",
+      "wikidata_id": "Q983029"
+    },
+    {
+      "id": "loch-lomond",
+      "name": "Loch Lomond",
+      "name_ko": "로크 로몬드",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 1,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 몰트(곡물)·꽃향 위주",
+      "location": {
+        "postcode": "G83 0TL",
+        "lat": 55.99426,
+        "lng": -4.57697
+      },
+      "founded": 1966,
+      "owner": null,
+      "wikidata_id": "Q982871"
+    },
+    {
+      "id": "longmorn",
+      "name": "Longmorn",
+      "name_ko": "롱몬",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 3,
+        "malty": 3,
+        "fruity": 2,
+        "floral": 3
+      },
+      "description_ko": "묵직한 바디, 견과(크림)·몰트(곡물)·꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV30 3SJ",
+        "lat": 57.63264,
+        "lng": -3.29719
+      },
+      "founded": 1894,
+      "owner": "Pernod Ricard",
+      "wikidata_id": "Q15242812"
+    },
+    {
+      "id": "macallan",
+      "name": "Macallan",
+      "name_ko": "맥캘란",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 4,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 4,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 1
+      },
+      "description_ko": "묵직한 바디, 와인(셰리)·단맛·과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 9RX",
+        "lat": 57.48477,
+        "lng": -3.20738
+      },
+      "founded": 1824,
+      "owner": "The Edrington Group",
+      "wikidata_id": "Q982891"
+    },
+    {
+      "id": "macduff",
+      "name": "Macduff",
+      "name_ko": "맥더프",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 1,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 2,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 0,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB4 3JT",
+        "lat": 57.63268,
+        "lng": -2.46855
+      },
+      "founded": 1962,
+      "owner": "Bacardi",
+      "wikidata_id": "Q200987"
+    },
+    {
+      "id": "mannochmore",
+      "name": "Mannochmore",
+      "name_ko": "매노크모어",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 1,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 견과(크림)·과일향 위주",
+      "location": {
+        "postcode": "IV30 3SS",
+        "lat": 57.63264,
+        "lng": -3.29719
+      },
+      "founded": 1971,
+      "owner": "Diageo",
+      "wikidata_id": "Q362391"
+    },
+    {
+      "id": "miltonduff",
+      "name": "Miltonduff",
+      "name_ko": "밀튼더프",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 4,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV30 3TQ",
+        "lat": 57.63264,
+        "lng": -3.29719
+      },
+      "founded": 1824,
+      "owner": null,
+      "wikidata_id": "Q1526981"
+    },
+    {
+      "id": "mortlach",
+      "name": "Mortlach",
+      "name_ko": "모틀락",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 3,
+        "winey": 3,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "묵직한 바디, 스파이시(나무)·와인(셰리) 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 4AQ",
+        "lat": 57.44399,
+        "lng": -3.11873
+      },
+      "founded": 1823,
+      "owner": "Diageo",
+      "wikidata_id": "Q501320"
+    },
+    {
+      "id": "oban",
+      "name": "Oban",
+      "name_ko": "오반",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 2,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 0
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PA34 5NH",
+        "lat": 56.41526,
+        "lng": -5.47183
+      },
+      "founded": 1794,
+      "owner": "Diageo",
+      "wikidata_id": "Q982708"
+    },
+    {
+      "id": "old-pulteney",
+      "name": "Old Pulteney",
+      "name_ko": "올드 풀트니",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 1,
+        "smoky": 2,
+        "medicinal": 2,
+        "tobacco": 1,
+        "honey": 0,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 스모키(피트)·약품향(짠맛) 위주",
+      "location": {
+        "postcode": "KW1 5BA",
+        "lat": 58.43488,
+        "lng": -3.08526
+      },
+      "founded": 1826,
+      "owner": null,
+      "wikidata_id": "Q845140"
+    },
+    {
+      "id": "royal-brackla",
+      "name": "Royal Brackla",
+      "name_ko": "로열 브라클라",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 1,
+        "tobacco": 1,
+        "honey": 1,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛·과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV12 5QY",
+        "lat": 57.53761,
+        "lng": -3.90523
+      },
+      "founded": 1812,
+      "owner": "Bacardi",
+      "wikidata_id": "Q448423"
+    },
+    {
+      "id": "royal-lochnagar",
+      "name": "Royal Lochnagar",
+      "name_ko": "로열 로크나가",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 3,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 3,
+        "floral": 1
+      },
+      "description_ko": "묵직한 바디, 과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB35 5TB",
+        "lat": 57.03449,
+        "lng": -3.2186
+      },
+      "founded": 1845,
+      "owner": null,
+      "wikidata_id": "Q2171061"
+    },
+    {
+      "id": "scapa",
+      "name": "Scapa",
+      "name_ko": "스카파",
+      "region": "islands",
+      "region_ko": "아일랜즈(섬)",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·꿀(바닐라) 위주",
+      "location": {
+        "postcode": "KW15 1SE",
+        "lat": 58.96372,
+        "lng": -2.99542
+      },
+      "founded": 1885,
+      "owner": "Pernod Ricard",
+      "wikidata_id": "Q982716"
+    },
+    {
+      "id": "speyburn",
+      "name": "Speyburn",
+      "name_ko": "스페이번",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 4,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 1,
+        "winey": 0,
+        "nutty": 0,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB38 7AG",
+        "lat": 57.54706,
+        "lng": -3.22247
+      },
+      "founded": 1897,
+      "owner": "Inver House Distillers",
+      "wikidata_id": "Q982655"
+    },
+    {
+      "id": "speyside",
+      "name": "Speyside",
+      "name_ko": "스페이사이드",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·견과(크림) 위주",
+      "location": {
+        "postcode": "PH21 1NS",
+        "lat": 57.08039,
+        "lng": -4.00217
+      },
+      "founded": 1990,
+      "owner": null,
+      "wikidata_id": "Q982775"
+    },
+    {
+      "id": "springbank",
+      "name": "Springbank",
+      "name_ko": "스프링뱅크",
+      "region": "campbeltown",
+      "region_ko": "캠벨타운",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 2,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 0,
+        "floral": 1
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "PA28 6EJ",
+        "lat": 55.429,
+        "lng": -5.60066
+      },
+      "founded": 1828,
+      "owner": null,
+      "wikidata_id": "Q982719"
+    },
+    {
+      "id": "strathisla",
+      "name": "Strathisla",
+      "name_ko": "스트라스아일라",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 2,
+        "nutty": 3,
+        "malty": 3,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 견과(크림)·몰트(곡물)·과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 3BS",
+        "lat": 57.52387,
+        "lng": -2.99086
+      },
+      "founded": 1786,
+      "owner": "Pernod Ricard",
+      "wikidata_id": "Q983051"
+    },
+    {
+      "id": "strathmill",
+      "name": "Strathmill",
+      "name_ko": "스트라스밀",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 3,
+        "floral": 2
+      },
+      "description_ko": "중간 바디, 단맛·과일향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB55 5DQ",
+        "lat": 57.54097,
+        "lng": -2.95966
+      },
+      "founded": 1891,
+      "owner": null,
+      "wikidata_id": "Q473301"
+    },
+    {
+      "id": "talisker",
+      "name": "Talisker",
+      "name_ko": "탈리스커",
+      "region": "islands",
+      "region_ko": "아일랜즈(섬)",
+      "flavors": {
+        "body": 4,
+        "sweetness": 2,
+        "smoky": 3,
+        "medicinal": 3,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 3,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 0
+      },
+      "description_ko": "묵직한 바디, 스모키(피트)·약품향(짠맛)·스파이시(나무) 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV47 8SR",
+        "lat": 57.30105,
+        "lng": -6.35217
+      },
+      "founded": 1830,
+      "owner": "Diageo",
+      "wikidata_id": "Q278"
+    },
+    {
+      "id": "tamdhu",
+      "name": "Tamdhu",
+      "name_ko": "탐두",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 0,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 단맛·꿀(바닐라) 위주",
+      "location": {
+        "postcode": "AB38 7RP",
+        "lat": 57.45891,
+        "lng": -3.3482
+      },
+      "founded": 1897,
+      "owner": "Ian Macleod Distillers Limited",
+      "wikidata_id": "Q982676"
+    },
+    {
+      "id": "tamnavulin",
+      "name": "Tamnavulin",
+      "name_ko": "탐나불린",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 1,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 2,
+        "floral": 3
+      },
+      "description_ko": "가벼운 바디, 단맛·꽃향 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB37 9JA",
+        "lat": 57.31871,
+        "lng": -3.31035
+      },
+      "founded": 1966,
+      "owner": null,
+      "wikidata_id": "Q1474840"
+    },
+    {
+      "id": "teaninich",
+      "name": "Teaninich",
+      "name_ko": "티니닉",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 2,
+        "medicinal": 1,
+        "tobacco": 0,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 0,
+        "nutty": 0,
+        "malty": 0,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·스모키(피트) 위주",
+      "location": {
+        "postcode": "IV17 0XB",
+        "lat": 57.69169,
+        "lng": -4.26029
+      },
+      "founded": 1817,
+      "owner": null,
+      "wikidata_id": "Q3516728"
+    },
+    {
+      "id": "tobermory",
+      "name": "Tobermory",
+      "name_ko": "토버모리",
+      "region": "islands",
+      "region_ko": "아일랜즈(섬)",
+      "flavors": {
+        "body": 1,
+        "sweetness": 1,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 0,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디의 균형 잡힌 스타일, 몰트(곡물)·과일향 위주",
+      "location": {
+        "postcode": "PA75 6NR",
+        "lat": 56.62081,
+        "lng": -6.06953
+      },
+      "founded": 1798,
+      "owner": null,
+      "wikidata_id": "Q982673"
+    },
+    {
+      "id": "tomatin",
+      "name": "Tomatin",
+      "name_ko": "토마틴",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 2,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 0,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "IV13 7YT",
+        "lat": 57.3411,
+        "lng": -4.01003
+      },
+      "founded": 1897,
+      "owner": null,
+      "wikidata_id": "Q982680"
+    },
+    {
+      "id": "tomintoul",
+      "name": "Tomintoul",
+      "name_ko": "토민타울",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 0,
+        "sweetness": 3,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 2,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 1,
+        "floral": 2
+      },
+      "description_ko": "가벼운 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "AB37 9AQ",
+        "lat": 57.31268,
+        "lng": -3.41108
+      },
+      "founded": 1964,
+      "owner": null,
+      "wikidata_id": "Q2440708"
+    },
+    {
+      "id": "tormore",
+      "name": "Tormore",
+      "name_ko": "토모어",
+      "region": "speyside",
+      "region_ko": "스페이사이드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 2,
+        "smoky": 1,
+        "medicinal": 0,
+        "tobacco": 0,
+        "honey": 1,
+        "spicy": 0,
+        "winey": 1,
+        "nutty": 2,
+        "malty": 1,
+        "fruity": 0,
+        "floral": 0
+      },
+      "description_ko": "중간 바디의 균형 잡힌 스타일, 단맛·견과(크림) 위주",
+      "location": {
+        "postcode": "PH26 3LR",
+        "lat": 57.39711,
+        "lng": -3.413
+      },
+      "founded": 1958,
+      "owner": null,
+      "wikidata_id": "Q982986"
+    },
+    {
+      "id": "tullibardine",
+      "name": "Tullibardine",
+      "name_ko": "툴리바딘",
+      "region": "highland",
+      "region_ko": "하이랜드",
+      "flavors": {
+        "body": 2,
+        "sweetness": 3,
+        "smoky": 0,
+        "medicinal": 0,
+        "tobacco": 1,
+        "honey": 0,
+        "spicy": 2,
+        "winey": 1,
+        "nutty": 1,
+        "malty": 2,
+        "fruity": 2,
+        "floral": 1
+      },
+      "description_ko": "중간 바디, 단맛 풍미가 두드러짐",
+      "location": {
+        "postcode": "PH4 1QG",
+        "lat": 56.2593,
+        "lng": -3.78229
+      },
+      "founded": 1949,
+      "owner": null,
+      "wikidata_id": "Q982597"
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+[
+  {
+    "slug": "aberfeldy",
+    "wikidata_id": "Q319559",
+    "label": "Aberfeldy Distillery",
+    "founded": 1896,
+    "owner": "Bacardi"
+  },
+  {
+    "slug": "aberlour",
+    "wikidata_id": "Q319639",
+    "label": "Aberlour distillery",
+    "founded": 1826,
+    "owner": "Pernod Ricard"
+  },
+  {
+    "slug": "ancnoc",
+    "wikidata_id": "Q982649",
+    "label": "Knockdhu distillery",
+    "founded": 1894,
+    "owner": "Inver House Distillers"
+  },
+  {
+    "slug": "ardbeg",
+    "wikidata_id": "Q274",
+    "label": "Ardbeg",
+    "founded": 1794,
+    "owner": "LVMH"
+  },
+  {
+    "slug": "ardmore",
+    "wikidata_id": "Q639631",
+    "label": "Ardmore distillery",
+    "founded": 1898,
+    "owner": null
+  },
+  {
+    "slug": "arran",
+    "wikidata_id": "Q699163",
+    "label": "Arran distillery",
+    "founded": 1995,
+    "owner": null
+  },
+  {
+    "slug": "auchentoshan",
+    "wikidata_id": "Q758604",
+    "label": "Auchentoshan distillery",
+    "founded": 1823,
+    "owner": "Suntory Global Spirits"
+  },
+  {
+    "slug": "auchroisk",
+    "wikidata_id": "Q758618",
+    "label": "Auchroisk distillery",
+    "founded": 1974,
+    "owner": null
+  },
+  {
+    "slug": "aultmore",
+    "wikidata_id": "Q4821838",
+    "label": "Aultmore distillery",
+    "founded": 1896,
+    "owner": "Bacardi"
+  },
+  {
+    "slug": "balblair",
+    "wikidata_id": "Q804683",
+    "label": "Balblair distillery",
+    "founded": 1790,
+    "owner": null
+  },
+  {
+    "slug": "balmenach",
+    "wikidata_id": "Q805469",
+    "label": "Balmenach distillery",
+    "founded": 1824,
+    "owner": null
+  },
+  {
+    "slug": "balvenie",
+    "wikidata_id": "Q805853",
+    "label": "Balvenie distillery",
+    "founded": 1892,
+    "owner": "William Grant & Sons"
+  },
+  {
+    "slug": "ben-nevis",
+    "wikidata_id": "Q816571",
+    "label": "Ben Nevis distillery",
+    "founded": 1825,
+    "owner": "Nikka Whisky Distilling"
+  },
+  {
+    "slug": "benriach",
+    "wikidata_id": "Q818147",
+    "label": "BenRiach",
+    "founded": 1898,
+    "owner": "Brown-Forman"
+  },
+  {
+    "slug": "benrinnes",
+    "wikidata_id": "Q818145",
+    "label": "Benrinnes distillery",
+    "founded": 1835,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "benromach",
+    "wikidata_id": "Q265437",
+    "label": "Benromach",
+    "founded": 1898,
+    "owner": "Gordon & MacPhail"
+  },
+  {
+    "slug": "bladnoch",
+    "wikidata_id": "Q634538",
+    "label": "Bladnoch distillery",
+    "founded": 1817,
+    "owner": null
+  },
+  {
+    "slug": "blair-athol",
+    "wikidata_id": "Q881152",
+    "label": "Blair Athol distillery",
+    "founded": 1798,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "bowmore",
+    "wikidata_id": "Q51905",
+    "label": "Bowmore distillery",
+    "founded": 1779,
+    "owner": "Suntory"
+  },
+  {
+    "slug": "bruichladdich",
+    "wikidata_id": "Q51908",
+    "label": "Bruichladdich Distillery",
+    "founded": 1881,
+    "owner": null
+  },
+  {
+    "slug": "bunnahabhain",
+    "wikidata_id": "Q51910",
+    "label": "Bunnahabhain Distillery",
+    "founded": 1881,
+    "owner": null
+  },
+  {
+    "slug": "caol-ila",
+    "wikidata_id": "Q51913",
+    "label": "Caol Ila Distillery",
+    "founded": 1846,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "cardhu",
+    "wikidata_id": "Q893272",
+    "label": "Cardhu distillery",
+    "founded": 1824,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "clynelish",
+    "wikidata_id": "Q124932",
+    "label": "Clynelish Distillery",
+    "founded": 1967,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "cragganmore",
+    "wikidata_id": "Q893266",
+    "label": "Cragganmore distillery",
+    "founded": 1869,
+    "owner": null
+  },
+  {
+    "slug": "craigellachie",
+    "wikidata_id": "Q1138727",
+    "label": "Craigellachie",
+    "founded": 1891,
+    "owner": "Bacardi"
+  },
+  {
+    "slug": "dailuaine",
+    "wikidata_id": "Q258976",
+    "label": "Dailuaine",
+    "founded": 1851,
+    "owner": null
+  },
+  {
+    "slug": "dalmore",
+    "wikidata_id": "Q893151",
+    "label": "Dalmore distillery",
+    "founded": 1839,
+    "owner": null
+  },
+  {
+    "slug": "dalwhinnie",
+    "wikidata_id": "Q773797",
+    "label": "Dalwhinnie distillery",
+    "founded": 1897,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "deanston",
+    "wikidata_id": "Q5246792",
+    "label": "Deanston distillery",
+    "founded": 1966,
+    "owner": null
+  },
+  {
+    "slug": "dufftown",
+    "wikidata_id": "Q1263993",
+    "label": "Dufftown distillery",
+    "founded": 1895,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "edradour",
+    "wikidata_id": "Q982705",
+    "label": "Edradour distillery",
+    "founded": 1825,
+    "owner": null
+  },
+  {
+    "slug": "fettercairn",
+    "wikidata_id": "Q967985",
+    "label": "Fettercairn distillery",
+    "founded": 1824,
+    "owner": "Whyte and Mackay / Emperador Inc."
+  },
+  {
+    "slug": "glen-elgin",
+    "wikidata_id": "Q138037",
+    "label": "Glen Elgin distillery",
+    "founded": 1898,
+    "owner": null
+  },
+  {
+    "slug": "glen-garioch",
+    "wikidata_id": "Q982670",
+    "label": "Glen Garioch distillery",
+    "founded": 1797,
+    "owner": null
+  },
+  {
+    "slug": "glen-grant",
+    "wikidata_id": "Q982683",
+    "label": "Glen Grant distillery",
+    "founded": 1840,
+    "owner": "Campari Group / Pernod Ricard"
+  },
+  {
+    "slug": "glen-keith",
+    "wikidata_id": "Q1461648",
+    "label": "Glen Keith distillery",
+    "founded": 1957,
+    "owner": null
+  },
+  {
+    "slug": "glen-moray",
+    "wikidata_id": "Q982841",
+    "label": "Glen Moray distillery",
+    "founded": 1897,
+    "owner": null
+  },
+  {
+    "slug": "glen-ord",
+    "wikidata_id": "Q982663",
+    "label": "Glen Ord Distillery",
+    "founded": 1838,
+    "owner": null
+  },
+  {
+    "slug": "glen-scotia",
+    "wikidata_id": "Q741360",
+    "label": "Glen Scotia distillery",
+    "founded": 1832,
+    "owner": null
+  },
+  {
+    "slug": "glen-spey",
+    "wikidata_id": "Q637058",
+    "label": "Glen Spey",
+    "founded": 1878,
+    "owner": null
+  },
+  {
+    "slug": "glenallachie",
+    "wikidata_id": "Q185904",
+    "label": "Glenallachie distillery",
+    "founded": 1967,
+    "owner": null
+  },
+  {
+    "slug": "glendronach",
+    "wikidata_id": "Q240163",
+    "label": "Glendronach distillery",
+    "founded": 1826,
+    "owner": null
+  },
+  {
+    "slug": "glendullan",
+    "wikidata_id": "Q283103",
+    "label": "Glendullan distillery",
+    "founded": 1897,
+    "owner": null
+  },
+  {
+    "slug": "glenfarclas",
+    "wikidata_id": "Q652203",
+    "label": "Glenfarclas distillery",
+    "founded": 1836,
+    "owner": null
+  },
+  {
+    "slug": "glenfiddich",
+    "wikidata_id": "Q911587",
+    "label": "Glenfiddich Distillery",
+    "founded": 1886,
+    "owner": "William Grant & Sons"
+  },
+  {
+    "slug": "glengoyne",
+    "wikidata_id": "Q982852",
+    "label": "Glengoyne distillery",
+    "founded": 1833,
+    "owner": "Ian Macleod Distillers Limited"
+  },
+  {
+    "slug": "glenkinchie",
+    "wikidata_id": "Q982834",
+    "label": "Glenkinchie distillery",
+    "founded": 1825,
+    "owner": null
+  },
+  {
+    "slug": "glenlivet",
+    "wikidata_id": "Q301412",
+    "label": "The Glenlivet",
+    "founded": 1824,
+    "owner": null
+  },
+  {
+    "slug": "glenlossie",
+    "wikidata_id": "Q1531018",
+    "label": "Glenlossie",
+    "founded": 1876,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "glenmorangie",
+    "wikidata_id": "Q157974",
+    "label": "Glenmorangie distillery",
+    "founded": 1843,
+    "owner": "LVMH"
+  },
+  {
+    "slug": "glenrothes",
+    "wikidata_id": "Q982492",
+    "label": "The Glenrothes distillery",
+    "founded": 1878,
+    "owner": null
+  },
+  {
+    "slug": "glenturret",
+    "wikidata_id": "Q982994",
+    "label": "Glenturret distillery",
+    "founded": null,
+    "owner": "Lalique Group"
+  },
+  {
+    "slug": "highland-park",
+    "wikidata_id": "Q982844",
+    "label": "Highland Park distillery",
+    "founded": 1788,
+    "owner": null
+  },
+  {
+    "slug": "inchgower",
+    "wikidata_id": "Q982658",
+    "label": "Inchgower distillery",
+    "founded": 1871,
+    "owner": null
+  },
+  {
+    "slug": "isle-of-jura",
+    "wikidata_id": "Q49646",
+    "label": "Jura distillery",
+    "founded": 1810,
+    "owner": null
+  },
+  {
+    "slug": "knockando",
+    "wikidata_id": "Q982812",
+    "label": "Knockando distillery",
+    "founded": 1898,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "lagavulin",
+    "wikidata_id": "Q280",
+    "label": "Lagavulin Distillery",
+    "founded": 1816,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "laphroaig",
+    "wikidata_id": "Q51888",
+    "label": "Laphroaig distillery",
+    "founded": 1815,
+    "owner": "Suntory Global Spirits"
+  },
+  {
+    "slug": "linkwood",
+    "wikidata_id": "Q983029",
+    "label": "Linkwood distillery",
+    "founded": 1821,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "loch-lomond",
+    "wikidata_id": "Q982871",
+    "label": "Loch Lomond distillery",
+    "founded": 1966,
+    "owner": null
+  },
+  {
+    "slug": "longmorn",
+    "wikidata_id": "Q15242812",
+    "label": "Longmorn distillery",
+    "founded": 1894,
+    "owner": "Pernod Ricard"
+  },
+  {
+    "slug": "macallan",
+    "wikidata_id": "Q982891",
+    "label": "The Macallan distillery",
+    "founded": 1824,
+    "owner": "The Edrington Group"
+  },
+  {
+    "slug": "macduff",
+    "wikidata_id": "Q200987",
+    "label": "Macduff",
+    "founded": 1962,
+    "owner": "Bacardi"
+  },
+  {
+    "slug": "mannochmore",
+    "wikidata_id": "Q362391",
+    "label": "Mannochmore distillery",
+    "founded": 1971,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "miltonduff",
+    "wikidata_id": "Q1526981",
+    "label": "Miltonduff distillery",
+    "founded": 1824,
+    "owner": null
+  },
+  {
+    "slug": "mortlach",
+    "wikidata_id": "Q501320",
+    "label": "Mortlach Distillery",
+    "founded": 1823,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "oban",
+    "wikidata_id": "Q982708",
+    "label": "Oban distillery",
+    "founded": 1794,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "old-pulteney",
+    "wikidata_id": "Q845140",
+    "label": "Old Pulteney",
+    "founded": 1826,
+    "owner": null
+  },
+  {
+    "slug": "royal-brackla",
+    "wikidata_id": "Q448423",
+    "label": "Royal Brackla",
+    "founded": 1812,
+    "owner": "Bacardi"
+  },
+  {
+    "slug": "royal-lochnagar",
+    "wikidata_id": "Q2171061",
+    "label": "Royal Lochnagar distillery",
+    "founded": 1845,
+    "owner": null
+  },
+  {
+    "slug": "scapa",
+    "wikidata_id": "Q982716",
+    "label": "Scapa distillery",
+    "founded": 1885,
+    "owner": "Pernod Ricard"
+  },
+  {
+    "slug": "speyburn",
+    "wikidata_id": "Q982655",
+    "label": "Speyburn-Glenlivet distillery",
+    "founded": 1897,
+    "owner": "Inver House Distillers"
+  },
+  {
+    "slug": "speyside",
+    "wikidata_id": "Q982775",
+    "label": "The Speyside distillery",
+    "founded": 1990,
+    "owner": null
+  },
+  {
+    "slug": "springbank",
+    "wikidata_id": "Q982719",
+    "label": "Springbank",
+    "founded": 1828,
+    "owner": null
+  },
+  {
+    "slug": "strathisla",
+    "wikidata_id": "Q983051",
+    "label": "Strathisla distillery",
+    "founded": 1786,
+    "owner": "Pernod Ricard"
+  },
+  {
+    "slug": "strathmill",
+    "wikidata_id": "Q473301",
+    "label": "Strathmill",
+    "founded": 1891,
+    "owner": null
+  },
+  {
+    "slug": "talisker",
+    "wikidata_id": "Q278",
+    "label": "Talisker distillery",
+    "founded": 1830,
+    "owner": "Diageo"
+  },
+  {
+    "slug": "tamdhu",
+    "wikidata_id": "Q982676",
+    "label": "Tamdhu distillery",
+    "founded": 1897,
+    "owner": "Ian Macleod Distillers Limited"
+  },
+  {
+    "slug": "tamnavulin",
+    "wikidata_id": "Q1474840",
+    "label": "Tamnavulin distillery",
+    "founded": 1966,
+    "owner": null
+  },
+  {
+    "slug": "teaninich",
+    "wikidata_id": "Q3516728",
+    "label": "Teaninich distillery",
+    "founded": 1817,
+    "owner": null
+  },
+  {
+    "slug": "tobermory",
+    "wikidata_id": "Q982673",
+    "label": "Tobermory distillery",
+    "founded": 1798,
+    "owner": null
+  },
+  {
+    "slug": "tomatin",
+    "wikidata_id": "Q982680",
+    "label": "Tomatin distillery",
+    "founded": 1897,
+    "owner": null
+  },
+  {
+    "slug": "tomintoul",
+    "wikidata_id": "Q2440708",
+    "label": "Tomintoul distillery",
+    "founded": 1964,
+    "owner": null
+  },
+  {
+    "slug": "tormore",
+    "wikidata_id": "Q982986",
+    "label": "Tormore distillery",
+    "founded": 1958,
+    "owner": null
+  },
+  {
+    "slug": "tullibardine",
+    "wikidata_id": "Q982597",
+    "label": "Tullibardine distillery",
+    "founded": 1949,
+    "owner": null
+  }
+]
