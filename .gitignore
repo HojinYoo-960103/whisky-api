@@ -3,3 +3,4 @@ __pycache__/
 .dev.vars
 node_modules/
 .wrangler/
+.shot/

@@ -60,6 +60,10 @@ npm run dev       # http://127.0.0.1:8787 에서 로컬 실행
 
 배포 주소: https://whisky-api.whisky-api.workers.dev
 
+## 웹 화면 (3단계)
+`docs/` 폴더의 정적 페이지가 위 API를 호출합니다 (GitHub Pages로 배포).
+로컬에서 보기: 저장소 폴더에서 `python -m http.server 8000` → http://127.0.0.1:8000/docs/
+
 시세 대응표(`data/whiskyhunter_slugs.json`)는 `python scripts/fetch_whiskyhunter.py`로 다시 만들 수 있습니다.
 Whisky Hunter 자료는 2024년 11월까지만 있습니다.
 

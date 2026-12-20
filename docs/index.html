@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>위스키 맛 지도</title>
+  <meta name="description" content="스코틀랜드 싱글몰트 86개 증류소의 맛 프로필로 취향에 맞는 위스키를 찾고, 경매 시세와 위치를 확인합니다.">
+  <!-- 지도 라이브러리 Leaflet (integrity: 파일이 바뀌지 않았는지 브라우저가 확인하는 값) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>위스키 맛 지도</h1>
+    <p class="sub">스코틀랜드 싱글몰트 증류소 86곳의 맛 프로필로 취향에 맞는 곳을 찾아보세요.</p>
+  </header>
+
+  <main>
+    <div class="columns">
+      <!-- 1. 추천 -->
+      <section class="card" aria-labelledby="rec-title">
+        <h2 id="rec-title">취향으로 찾기</h2>
+
+        <div class="tabs" role="tablist">
+          <button role="tab" id="tab-flavor" aria-selected="true" aria-controls="panel-flavor">맛 점수로</button>
+          <button role="tab" id="tab-like" aria-selected="false" aria-controls="panel-like">좋아하는 증류소로</button>
+        </div>
+
+        <form id="form-flavor" class="panel" role="tabpanel" aria-labelledby="tab-flavor">
+          <p class="hint">원하는 맛만 체크하고 강도를 정하세요. 체크한 항목만 비교합니다. (0 없음 ~ 4 매우 강함)</p>
+          <div id="sliders" class="sliders"></div>
+          <div class="actions">
+            <label>개수 <select name="limit"><option>3</option><option selected>5</option><option>10</option></select></label>
+            <button type="submit" class="primary" id="btn-flavor" disabled>추천 받기</button>
+          </div>
+        </form>
+
+        <form id="form-like" class="panel" role="tabpanel" aria-labelledby="tab-like" hidden>
+          <p class="hint">좋아하는 증류소를 고르면 12개 맛 항목의 균형이 비슷한 곳을 찾습니다.</p>
+          <label class="block">증류소 <select name="like" id="like-select"></select></label>
+          <div class="actions">
+            <label>개수 <select name="limit"><option>3</option><option selected>5</option><option>10</option></select></label>
+            <button type="submit" class="primary">추천 받기</button>
+          </div>
+        </form>
+
+        <div id="results" aria-live="polite"></div>
+      </section>
+
+      <!-- 2. 상세 -->
+      <section class="card" aria-labelledby="detail-title" id="detail">
+        <div class="detail-head">
+          <h2 id="detail-title">증류소 상세</h2>
+          <label>증류소 <select id="detail-select"></select></label>
+        </div>
+        <div id="detail-info"></div>
+
+        <h3>맛 프로필</h3>
+        <label class="compare">비교 대상 <select id="compare-select"><option value="">없음</option></select></label>
+        <div class="radar-wrap">
+          <div id="radar"></div>
+          <div id="radar-legend" class="legend"></div>
+        </div>
+        <details>
+          <summary>맛 점수 표로 보기</summary>
+          <div id="flavor-table"></div>
+        </details>
+
+        <h3>경매 시세 <span class="muted">(Whisky Hunter, 영국 파운드)</span></h3>
+        <div class="price-controls">
+          <label>기간 <select id="months-select">
+            <option value="12" selected>최근 12개월</option>
+            <option value="36">최근 3년</option>
+            <option value="120">최근 10년</option>
+          </select></label>
+        </div>
+        <div id="price"></div>
+      </section>
+    </div>
+
+    <!-- 3. 지도 -->
+    <section class="card" aria-labelledby="map-title">
+      <div class="detail-head">
+        <h2 id="map-title">증류소 지도</h2>
+        <label>지역 <select id="region-select"><option value="">전체</option></select></label>
+      </div>
+      <div id="map" role="region" aria-label="증류소 위치 지도"></div>
+      <p class="muted small">점을 누르면 이름이 나오고, '상세 보기'로 위의 상세 화면이 바뀝니다. <span class="dot sel"></span> 선택한 증류소</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>데이터 출처: David Wishart, <i>Whisky Classified</i> 맛 분류 (R 패키지 DescTools의 d.whisky, GPL-2 이상) ·
+      위키데이터 (CC0) · 경매 시세 <a href="https://whiskyhunter.net">Whisky Hunter</a> ·
+      지도 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 기여자</p>
+    <p>맛 점수는 병이 아니라 증류소 단위이며, 오래전 정리된 자료라 현재 제품과 다를 수 있습니다.
+      API: <a id="api-link" href="#"></a></p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

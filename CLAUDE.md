@@ -25,7 +25,15 @@ API 개념 학습용 보고서("API 개념 및 만드는 방법 조사 보고서
   - Whisky Hunter 자료는 2024-11에서 멈춰 있음 (2026-12 확인). 응답 note에 최신 월 표시
   - Cache API(`caches.default`)로 하루 캐시, `X-Cache: HIT/MISS` 헤더로 확인 가능 (workers.dev에서도 HIT 확인됨)
   - summary.mean_per_lot은 월 평균의 평균이 아니라 총액÷병 수
-- 다음: 7번(선택, 관세청 수입 통계) 또는 3단계 웹 화면
+- 7번(관세청)은 보류, 3단계로 먼저 넘어감
+
+## 3단계 진행 상황
+- 8번 웹 화면 작성: `docs/` (index.html, style.css, app.js — 빌드 도구 없는 순수 HTML/JS, Leaflet 1.9.4만 CDN)
+  - 맛 슬라이더(체크한 항목만 전송) / 좋아하는 증류소 추천, 상세(레이더 + 비교 대상 겹치기 + 표), 시세(요약 + 꺾은선 + 표), 지도(지역 필터)
+  - 주소 끝 `#laphroaig`로 특정 증류소 바로 열기
+  - 로컬 확인: 저장소 폴더에서 `python -m http.server 8000` → http://127.0.0.1:8000/docs/
+  - 스크린샷 확인용 파일은 `.shot/` (gitignore). headless Edge는 창 최소 너비가 있어 모바일은 390px iframe으로 확인할 것
+- 다음: GitHub 저장소 만들고 push → Pages(브랜치 master, 폴더 /docs) 설정
 
 ## 남은 계획
 ### 1단계 마무리
