@@ -33,7 +33,9 @@ API 개념 학습용 보고서("API 개념 및 만드는 방법 조사 보고서
   - 주소 끝 `#laphroaig`로 특정 증류소 바로 열기
   - 로컬 확인: 저장소 폴더에서 `python -m http.server 8000` → http://127.0.0.1:8000/docs/
   - 스크린샷 확인용 파일은 `.shot/` (gitignore). headless Edge는 창 최소 너비가 있어 모바일은 390px iframe으로 확인할 것
-- 다음: GitHub 저장소 만들고 push → Pages(브랜치 master, 폴더 /docs) 설정
+- 2026-12-20 공개: 저장소 https://github.com/HojinYoo-960103/whisky-api (Public), 화면 https://hojinyoo-960103.github.io/whisky-api/
+  - Pages: master 브랜치 /docs. `git push`하면 1~2분 뒤 자동 반영. gh CLI(Scoop 설치)로 로그인되어 있음
+- 다음: 9번(시음노트 API, 실제 시음 시작 후) / 10번(보고서 활용 사례 정리) / 보류한 7번
 
 ## 남은 계획
 ### 1단계 마무리
